@@ -14,7 +14,7 @@ Welcome to the official repository for **Vertex Labs**, a software and technolog
 ---
 
 ### Featured Projects
-- **V-Send (Vitu Chat):** A real-time messaging and developer community platform backed by Node.js, Express, MongoDB Atlas, and Firebase.
+- **V-Send (Under Development):** A real-time messaging and developer community platform backed by Kotlin, Express, MongoDB Atlas, and Firebase.
 - **Compass Mail:** A dark-mode rich-media email studio featuring dynamic GLSL wave shaders and modern API delivery.
 - **Vertex App Store:** A web and Android WebView distribution portal showcasing custom applications and developer utilities.
 
