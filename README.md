@@ -28,6 +28,6 @@ Welcome to the official repository for **Vertex Labs**, a software and technolog
 ---
 
 ### Connect & Collaborate
-- **Portfolio:** [gracevertex.netlify.app](https://vertexlabsio.netlify.app)
+- **Portfolio:** [gracevertex.netlify.app](https://gracevertex.netlify.app)
 - **Email:** support.vertexlabs@gmail.com
 - **Phone:** +256 744 907 937
