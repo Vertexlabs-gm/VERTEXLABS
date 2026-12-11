@@ -1,0 +1,56 @@
+# Dependencies & Package Managers
+node_modules/
+jspm_packages/
+.pnp/
+.pnp.js
+
+# Build Outputs & Caches
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+.turbo/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Android & Mobile (Kotlin / Gradle / WebView)
+*.iml
+.gradle/
+/local.properties
+*.hprof
+*.jks
+*.keystore
+app/build/
+.cxx/
+
+# IDE & Editor Files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs & OS Artifacts
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
